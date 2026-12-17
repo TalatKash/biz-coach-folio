@@ -6,3 +6,4 @@
 - [x] Replace portfolio thumbnails with the user's screenshots, in the supplied site order.
 - [x] Rebrand the site and project name to WebIntent Studio while preserving the current visual style.
 - [x] Update the contact email to hello@webintent.studio.
+- [ ] Create a user-friendly blog with practical website-building tips.
